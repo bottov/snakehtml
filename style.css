@@ -1,0 +1,92 @@
+body {
+    background: #222;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+#game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #333;
+    padding: 24px 32px 32px 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 32px #000a;
+    max-width: 95vw;
+}
+#game {
+    background: #111;
+    border: 2px solid #fff;
+    display: block;
+    margin-bottom: 16px;
+    max-width: 90vw;
+    height: auto;
+}
+#score, #highscore {
+    font-size: 1.2em;
+    margin-top: 8px;
+}
+#highscore {
+    color: #ffd700;
+}
+#controls {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+#start-btn {
+    padding: 4px 12px;
+    font-size: 1em;
+    border-radius: 6px;
+    border: none;
+    background: #2ecc40;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#start-btn:hover {
+    background: #27ae60;
+}
+#mobile-controls {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 18px;
+    gap: 8px;
+}
+#mobile-controls .ctrl {
+    width: 48px;
+    height: 48px;
+    font-size: 2em;
+    border-radius: 50%;
+    border: none;
+    background: #444;
+    color: #fff;
+    margin: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#mobile-controls .ctrl:active {
+    background: #2ecc40;
+}
+@media (max-width: 600px) {
+    #game-container {
+        padding: 8vw 2vw 6vw 2vw;
+        border-radius: 6vw;
+    }
+    #game {
+        width: 90vw !important;
+        height: 90vw !important;
+        max-width: 90vw;
+        max-height: 90vw;
+    }
+    #mobile-controls {
+        display: flex;
+    }
+} 

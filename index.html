@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Змейка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Змейка</h1>
+    <div id="game-container">
+        <div id="controls">
+            <label for="speed">Скорость: </label>
+            <select id="speed">
+                <option value="150">Медленно</option>
+                <option value="100" selected>Средне</option>
+                <option value="60">Быстро</option>
+            </select>
+            <button id="start-btn">Старт</button>
+        </div>
+        <canvas id="game" width="400" height="400"></canvas>
+        <div id="score">Счёт: 0</div>
+        <div id="highscore">Рекорд: 0</div>
+        <div id="mobile-controls">
+            <button class="ctrl" id="btn-up">▲</button>
+            <div>
+                <button class="ctrl" id="btn-left">◀</button>
+                <button class="ctrl" id="btn-down">▼</button>
+                <button class="ctrl" id="btn-right">▶</button>
+            </div>
+        </div>
+    </div>
+    <script src="snake.js"></script>
+</body>
+</html> 
